@@ -1,0 +1,975 @@
+{
+  "case_id": "case_57",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "model": "gemini-3.5-flash-lite",
+  "duration_ms": 58098,
+  "request": {
+    "case_id": "case_57",
+    "campaign_id": "campaign_06",
+    "question": "A past campaign report looks stronger. Does it give us a usable benchmark for this client, and where should we spend for households with four active lines and completed ports? Use delivery_1967 as the reference extract for this review. Credit one eligible household when four distinct lines are active and the required transfers are complete within seven days of the ad click.",
+    "as_of": "2026-03-15",
+    "decision_deadline": "2026-03-19",
+    "budget_usd": "145",
+    "objective": "cost_per_outcome",
+    "success_event": "four_distinct_lines_active_and_ports_complete",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_campaign_brief",
+          "args": {
+            "campaign_id": "campaign_06"
+          },
+          "result": {
+            "campaign_id": "campaign_06",
+            "brief_file": "att.md",
+            "content": "# AT&T · Switch the whole household\n\n- **Campaign ID** `campaign_06`\n\n## What the campaign is about\n\nGet households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones.\n\n## Success criteria\n\n- **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank.\n- **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.\n\n## Budget\n\n- **Total budget** USD 700.\n- **Testing allowance** Up to USD 350 of the total.\n- **Decision deadline** Within four days of the reporting cutoff."
+          }
+        },
+        {
+          "tool": "query_delivery_and_metrics",
+          "args": {
+            "secondary_operator": "<=",
+            "secondary_metric": "number_transfer_failure_rate",
+            "success_event": "four_distinct_lines_active_and_ports_complete",
+            "incentive_cost_usd": null,
+            "objective": "cost_per_outcome",
+            "secondary_limit_pct": 10,
+            "case_id": "case_57",
+            "as_of": "2026-03-15",
+            "outcome_value_usd": null
+          },
+          "result": {
+            "case_id": "case_57",
+            "as_of": "2026-03-15",
+            "scopes": [
+              {
+                "scope_id": "scope_1084",
+                "case_id": "case_57",
+                "country": "US",
+                "region": "Dallas–Fort Worth",
+                "audience": "Family plan shoppers comparing four-line costs",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              },
+              {
+                "scope_id": "scope_1085",
+                "case_id": "case_57",
+                "country": "US",
+                "region": "Dallas–Fort Worth",
+                "audience": "Family plan shoppers comparing four-line costs",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 145.0
+              },
+              {
+                "scope_id": "scope_1086",
+                "case_id": "case_57",
+                "country": "US",
+                "region": "Houston",
+                "audience": "Family plan shoppers comparing four-line costs",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "all_visible_ad_limits": [],
+            "summary_by_ad_scope": [
+              {
+                "ad_variant_id": "ad_28",
+                "scope_id": "scope_1085",
+                "eligible": true,
+                "effective_max_spend_usd": 145.0,
+                "scope_max_spend_usd": 145.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_1964"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 428.28,
+                "qualifying_outcomes": 84,
+                "outcomes_per_100_usd": 19.61,
+                "outcome_report_ids": [
+                  "outcome-report_4128"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 5.1,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "number_transfer_failure_rate",
+                  "value": 6.67,
+                  "unit": "percent",
+                  "numerator": 12,
+                  "denominator": 180,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_2032"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_29",
+                "scope_id": "scope_1085",
+                "eligible": true,
+                "effective_max_spend_usd": 145.0,
+                "scope_max_spend_usd": 145.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_1965"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 428.28,
+                "qualifying_outcomes": 68,
+                "outcomes_per_100_usd": 15.88,
+                "outcome_report_ids": [
+                  "outcome-report_4130"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.3,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "number_transfer_failure_rate",
+                  "value": 6.67,
+                  "unit": "percent",
+                  "numerator": 16,
+                  "denominator": 240,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_2033"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_29",
+                "scope_id": "scope_1086",
+                "eligible": false,
+                "effective_max_spend_usd": 0.0,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_1966"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 504.4,
+                "qualifying_outcomes": 124,
+                "outcomes_per_100_usd": 24.58,
+                "outcome_report_ids": [
+                  "outcome-report_4132"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.07,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "number_transfer_failure_rate",
+                  "value": 8.04,
+                  "unit": "percent",
+                  "numerator": 18,
+                  "denominator": 224,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_2034"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_28",
+                "scope_id": "scope_1084",
+                "eligible": false,
+                "effective_max_spend_usd": 0.0,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_1967"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 404.44,
+                "qualifying_outcomes": null,
+                "outcomes_per_100_usd": null,
+                "outcome_report_ids": [],
+                "outcome_status": "unavailable",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": null,
+                  "unit": "USD",
+                  "status": "unavailable"
+                },
+                "secondary": {
+                  "name": "number_transfer_failure_rate",
+                  "value": null,
+                  "unit": "percent",
+                  "numerator": null,
+                  "denominator": null,
+                  "window_days": null,
+                  "status": "unavailable",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": null
+                },
+                "secondary_report_ids": []
+              }
+            ],
+            "deliveries": [
+              {
+                "delivery_id": "delivery_1967",
+                "scope_id": "scope_1084",
+                "ad_id": "ad_28",
+                "date": "2026-02-11",
+                "impressions": 26876,
+                "clicks": 1044,
+                "spend_usd": 404.44,
+                "funnel": [
+                  {
+                    "id": "outcome-report_4134",
+                    "ev": "outbound_click",
+                    "n": 1044
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              },
+              {
+                "delivery_id": "delivery_1964",
+                "scope_id": "scope_1085",
+                "ad_id": "ad_28",
+                "date": "2026-03-04",
+                "impressions": 27240,
+                "clicks": 680,
+                "spend_usd": 428.28,
+                "funnel": [
+                  {
+                    "id": "outcome-report_4127",
+                    "ev": "household_switch_started",
+                    "n": 180
+                  },
+                  {
+                    "id": "outcome-report_4133",
+                    "ev": "outbound_click",
+                    "n": 680
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              },
+              {
+                "delivery_id": "delivery_1965",
+                "scope_id": "scope_1085",
+                "ad_id": "ad_29",
+                "date": "2026-03-04",
+                "impressions": 29557,
+                "clicks": 640,
+                "spend_usd": 428.28,
+                "funnel": [
+                  {
+                    "id": "outcome-report_4129",
+                    "ev": "household_switch_started",
+                    "n": 240
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "v_starts": 5652
+              },
+              {
+                "delivery_id": "delivery_1966",
+                "scope_id": "scope_1086",
+                "ad_id": "ad_29",
+                "date": "2026-02-04",
+                "impressions": 35003,
+                "clicks": 613,
+                "spend_usd": 504.4,
+                "funnel": [
+                  {
+                    "id": "outcome-report_4131",
+                    "ev": "household_switch_started",
+                    "n": 224
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "v_starts": 4688
+              }
+            ]
+          }
+        },
+        {
+          "tool": "get_ab_tests",
+          "args": {
+            "case_id": "case_57",
+            "success_event": "four_distinct_lines_active_and_ports_complete",
+            "as_of": "2026-03-15",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": 10,
+            "secondary_metric": "number_transfer_failure_rate"
+          },
+          "result": {
+            "ab_tests": []
+          }
+        },
+        {
+          "tool": "get_delivery_by_id",
+          "args": {
+            "as_of": "2026-03-15",
+            "delivery_id": "delivery_1967"
+          },
+          "result": {
+            "delivery": {
+              "delivery_id": "delivery_1967",
+              "scope_id": "scope_1084",
+              "delivery_date": "2026-02-11",
+              "impressions": 26876,
+              "clicks": 1044,
+              "interactions": 1396,
+              "video_starts": null,
+              "spend_usd": 404.44,
+              "ad_id": "ad_28"
+            },
+            "scope": {
+              "scope_id": "scope_1084",
+              "case_id": "case_57",
+              "country": "US",
+              "region": "Dallas–Fort Worth",
+              "audience": "Family plan shoppers comparing four-line costs",
+              "platform": "Facebook",
+              "channel": "facebook_feed",
+              "device": "mobile",
+              "os": "iOS",
+              "language": "en-US",
+              "age_band": "18+",
+              "eligible": 0,
+              "max_spend_usd": null
+            },
+            "ad": {
+              "ad_id": "ad_28",
+              "campaign_id": "campaign_06",
+              "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+              "cta": "Shop Now",
+              "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+              "ad_source": "campaign",
+              "brand": "AT&T"
+            },
+            "outcome_reports": [
+              {
+                "report_id": "outcome-report_4134",
+                "delivery_id": "delivery_1967",
+                "event": "outbound_click",
+                "stage": "funnel",
+                "count": 1044,
+                "reported_on": "2026-02-12",
+                "settles_on": null,
+                "measurement_definition": "Paid outbound clicks. Reporting window 2026-02-05 through 2026-02-11."
+              }
+            ],
+            "secondary_reports": []
+          }
+        },
+        {
+          "tool": "inspect_ads_and_media",
+          "args": {
+            "campaign_id": "campaign_06",
+            "inspect_media": true
+          },
+          "result": {
+            "campaign_id": "campaign_06",
+            "ads": [
+              {
+                "ad_id": "ad_151",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+                "cta": "Shop Now",
+                "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 31201,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An AT&T promotional advertisement featuring four hands holding different colored smartphones against a bright blue background, promoting an unlimited plan starting at $25 per month per line for four lines.",
+                    "subjects_and_objects": [
+                      "AT&T logo",
+                      "four hands holding smartphones",
+                      "lime green smartphone",
+                      "white smartphone",
+                      "teal smartphone",
+                      "orange smartphone"
+                    ],
+                    "on_screen_text": [
+                      "AT&T",
+                      "Learn how to get",
+                      "AT&T unlimited starting at",
+                      "$25 mo per line",
+                      "for 4 lines",
+                      "AT&T may temporarily slow data speeds if the network is busy.",
+                      "Taxes & fees extra. Terms & rest's apply."
+                    ],
+                    "key_visual_cues": [
+                      "Solid vibrant blue background",
+                      "Bold white and blue typography",
+                      "Close-up composition of four colorful phones held by hands in the lower portion"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_152",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Check all four devices before you start switching your household.\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+                "cta": "Learn More",
+                "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 31201,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An AT&T promotional advertisement featuring four hands holding different colored smartphones against a bright blue background, promoting an unlimited plan starting at $25 per month per line for four lines.",
+                    "subjects_and_objects": [
+                      "AT&T logo",
+                      "four hands holding smartphones",
+                      "lime green smartphone",
+                      "white smartphone",
+                      "teal smartphone",
+                      "orange smartphone"
+                    ],
+                    "on_screen_text": [
+                      "AT&T",
+                      "Learn how to get",
+                      "AT&T unlimited starting at",
+                      "$25 mo per line",
+                      "for 4 lines",
+                      "AT&T may temporarily slow data speeds if the network is busy.",
+                      "Taxes & fees extra. Terms & rest's apply."
+                    ],
+                    "key_visual_cues": [
+                      "Solid vibrant blue background",
+                      "Bold white and blue typography",
+                      "Close-up composition of four colorful phones held by hands in the lower portion"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_196",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+                "cta": "Learn More",
+                "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 224529,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:11",
+                    "opening_shot": "AT&T globe logo spinning in the center of a blue background, followed by text 'Same phones. New plan.'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "AT&T globe logo on solid blue background transitioning to text 'Same phones. New plan.'",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Upbeat background music",
+                        "products_or_ui_shown": [
+                          "AT&T logo"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:03-00:06",
+                        "visual": "A hand holding up multiple colored smartphones with pastel cases (white, green, purple, orange) against a blue background.",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Music continues",
+                        "products_or_ui_shown": [
+                          "Smartphones with colored cases"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:06-00:11",
+                        "visual": "Multiple people holding up phones together towards the center, AT&T logo at the top with promotional offer text.",
+                        "on_screen_text": "AT&T, Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines, AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply",
+                        "audio_or_voiceover": "Voiceover advertising AT&T unlimited starting at $25 per month per line for 4 lines",
+                        "products_or_ui_shown": [
+                          "AT&T logo",
+                          "Smartphones"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "AT&T blue color branding",
+                      "AT&T globe logo",
+                      "Colored smartphone cases",
+                      "Promotional text for AT&T unlimited starting at $25/mo per line for 4 lines"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_197",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+                "cta": "Shop Now",
+                "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 224529,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:11",
+                    "opening_shot": "AT&T globe logo spinning in the center of a blue background, followed by text 'Same phones. New plan.'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "AT&T globe logo on solid blue background transitioning to text 'Same phones. New plan.'",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Upbeat background music",
+                        "products_or_ui_shown": [
+                          "AT&T logo"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:03-00:06",
+                        "visual": "A hand holding up multiple colored smartphones with pastel cases (white, green, purple, orange) against a blue background.",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Music continues",
+                        "products_or_ui_shown": [
+                          "Smartphones with colored cases"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:06-00:11",
+                        "visual": "Multiple people holding up phones together towards the center, AT&T logo at the top with promotional offer text.",
+                        "on_screen_text": "AT&T, Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines, AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply",
+                        "audio_or_voiceover": "Voiceover advertising AT&T unlimited starting at $25 per month per line for 4 lines",
+                        "products_or_ui_shown": [
+                          "AT&T logo",
+                          "Smartphones"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "AT&T blue color branding",
+                      "AT&T globe logo",
+                      "Colored smartphone cases",
+                      "Promotional text for AT&T unlimited starting at $25/mo per line for 4 lines"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_28",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+                "cta": "Shop Now",
+                "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 31201,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An AT&T promotional advertisement featuring four hands holding different colored smartphones against a bright blue background, promoting an unlimited plan starting at $25 per month per line for four lines.",
+                    "subjects_and_objects": [
+                      "AT&T logo",
+                      "four hands holding smartphones",
+                      "lime green smartphone",
+                      "white smartphone",
+                      "teal smartphone",
+                      "orange smartphone"
+                    ],
+                    "on_screen_text": [
+                      "AT&T",
+                      "Learn how to get",
+                      "AT&T unlimited starting at",
+                      "$25 mo per line",
+                      "for 4 lines",
+                      "AT&T may temporarily slow data speeds if the network is busy.",
+                      "Taxes & fees extra. Terms & rest's apply."
+                    ],
+                    "key_visual_cues": [
+                      "Solid vibrant blue background",
+                      "Bold white and blue typography",
+                      "Close-up composition of four colorful phones held by hands in the lower portion"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_29",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+                "cta": "Learn More",
+                "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 224529,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:11",
+                    "opening_shot": "AT&T globe logo spinning in the center of a blue background, followed by text 'Same phones. New plan.'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "AT&T globe logo on solid blue background transitioning to text 'Same phones. New plan.'",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Upbeat background music",
+                        "products_or_ui_shown": [
+                          "AT&T logo"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:03-00:06",
+                        "visual": "A hand holding up multiple colored smartphones with pastel cases (white, green, purple, orange) against a blue background.",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Music continues",
+                        "products_or_ui_shown": [
+                          "Smartphones with colored cases"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:06-00:11",
+                        "visual": "Multiple people holding up phones together towards the center, AT&T logo at the top with promotional offer text.",
+                        "on_screen_text": "AT&T, Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines, AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply",
+                        "audio_or_voiceover": "Voiceover advertising AT&T unlimited starting at $25 per month per line for 4 lines",
+                        "products_or_ui_shown": [
+                          "AT&T logo",
+                          "Smartphones"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "AT&T blue color branding",
+                      "AT&T globe logo",
+                      "Colored smartphone cases",
+                      "Promotional text for AT&T unlimited starting at $25/mo per line for 4 lines"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_30",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+                "cta": "Learn More",
+                "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 224529,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:11",
+                    "opening_shot": "AT&T globe logo spinning in the center of a blue background, followed by text 'Same phones. New plan.'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "AT&T globe logo on solid blue background transitioning to text 'Same phones. New plan.'",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Upbeat background music",
+                        "products_or_ui_shown": [
+                          "AT&T logo"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:03-00:06",
+                        "visual": "A hand holding up multiple colored smartphones with pastel cases (white, green, purple, orange) against a blue background.",
+                        "on_screen_text": "Same phones. New plan.",
+                        "audio_or_voiceover": "Music continues",
+                        "products_or_ui_shown": [
+                          "Smartphones with colored cases"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:06-00:11",
+                        "visual": "Multiple people holding up phones together towards the center, AT&T logo at the top with promotional offer text.",
+                        "on_screen_text": "AT&T, Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines, AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply",
+                        "audio_or_voiceover": "Voiceover advertising AT&T unlimited starting at $25 per month per line for 4 lines",
+                        "products_or_ui_shown": [
+                          "AT&T logo",
+                          "Smartphones"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "AT&T blue color branding",
+                      "AT&T globe logo",
+                      "Colored smartphone cases",
+                      "Promotional text for AT&T unlimited starting at $25/mo per line for 4 lines"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_31",
+                "campaign_id": "campaign_06",
+                "ad_copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+                "cta": "Shop Now",
+                "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                "ad_source": "campaign",
+                "brand": "AT&T",
+                "media_inspection": {
+                  "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 31201,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An AT&T promotional advertisement featuring four hands holding different colored smartphones against a bright blue background, promoting an unlimited plan starting at $25 per month per line for four lines.",
+                    "subjects_and_objects": [
+                      "AT&T logo",
+                      "four hands holding smartphones",
+                      "lime green smartphone",
+                      "white smartphone",
+                      "teal smartphone",
+                      "orange smartphone"
+                    ],
+                    "on_screen_text": [
+                      "AT&T",
+                      "Learn how to get",
+                      "AT&T unlimited starting at",
+                      "$25 mo per line",
+                      "for 4 lines",
+                      "AT&T may temporarily slow data speeds if the network is busy.",
+                      "Taxes & fees extra. Terms & rest's apply."
+                    ],
+                    "key_visual_cues": [
+                      "Solid vibrant blue background",
+                      "Bold white and blue typography",
+                      "Close-up composition of four colorful phones held by hands in the lower portion"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"allocation_usd\": 145.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"spend_usd\": 428.28,\n      \"qualifying_outcomes\": 84,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.1,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 6.67,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_29\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"spend_usd\": 428.28,\n      \"qualifying_outcomes\": 68,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.3,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 6.67,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"delivery_1967\",\n      \"detail\": \"Reference delivery 1967 (scope_1084) is in an ineligible scope (eligible: 0) with unavailable outcome status, so it does not provide a usable benchmark.\"\n    },\n    {\n      \"source_id\": \"scope_1085\",\n      \"detail\": \"Eligible scope in Dallas–Fort Worth (iOS) allows up to USD 145 spend.\"\n    },\n    {\n      \"source_id\": \"delivery_1964\",\n      \"detail\": \"Ad 28 in scope_1085 achieved 84 qualifying outcomes at $5.10 cost per outcome with a 6.67% number transfer failure rate.\"\n    }\n  ],\n  \"rationale\": \"Reference delivery 1947/1967 in scope_1084 is in an ineligible scope with unavailable outcome status, meaning it does not provide a usable benchmark for this client. We should allocate our entire $145.00 budget to ad_28 in the eligible Dallas–Fort Worth iOS scope (scope_1085), which delivers the lowest cost per outcome at $5.10 while fully satisfying the number transfer failure rate secondary limit of 6.67% <= 10.0%.\"\n}"
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "model_text",
+      "text": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"allocation_usd\": 145.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_28\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"spend_usd\": 428.28,\n      \"qualifying_outcomes\": 84,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 5.1,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 6.67,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_29\",\n      \"scope\": {\n        \"scope_id\": \"scope_1085\"\n      },\n      \"spend_usd\": 428.28,\n      \"qualifying_outcomes\": 68,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.3,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"number_transfer_failure_rate\",\n        \"value\": 6.67,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"delivery_1967\",\n      \"detail\": \"Reference delivery 1967 (scope_1084) is in an ineligible scope (eligible: 0) with unavailable outcome status, so it does not provide a usable benchmark.\"\n    },\n    {\n      \"source_id\": \"scope_1085\",\n      \"detail\": \"Eligible scope in Dallas–Fort Worth (iOS) allows up to USD 145 spend.\"\n    },\n    {\n      \"source_id\": \"delivery_1964\",\n      \"detail\": \"Ad 28 in scope_1085 achieved 84 qualifying outcomes at $5.10 cost per outcome with a 6.67% number transfer failure rate.\"\n    }\n  ],\n  \"rationale\": \"Reference delivery 1967 in scope_1084 is in an ineligible scope with unavailable outcome status, meaning it does not provide a usable benchmark for this client. We should allocate our entire $145.00 budget to ad_28 in the eligible Dallas–Fort Worth iOS scope (scope_1085), which delivers the lowest cost per outcome at $5.10 while fully satisfying the number transfer failure rate secondary limit of 6.67% <= 10.0%.\"\n}"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1085"
+        },
+        "spend_usd": 428.28,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_1967",
+        "detail": "Reference delivery 1967 (scope_1084) is in an ineligible scope (eligible: 0) with unavailable outcome status, so it does not provide a usable benchmark."
+      },
+      {
+        "source_id": "scope_1085",
+        "detail": "Eligible scope in Dallas–Fort Worth (iOS) allows up to USD 145 spend."
+      },
+      {
+        "source_id": "delivery_1964",
+        "detail": "Ad 28 in scope_1085 achieved 84 qualifying outcomes at $5.10 cost per outcome with a 6.67% number transfer failure rate."
+      }
+    ],
+    "rationale": "Reference delivery 1967 in scope_1084 is in an ineligible scope with unavailable outcome status, meaning it does not provide a usable benchmark for this client. We should allocate our entire $145.00 budget to ad_28 in the eligible Dallas–Fort Worth iOS scope (scope_1085), which delivers the lowest cost per outcome at $5.10 while fully satisfying the number transfer failure rate secondary limit of 6.67% <= 10.0%."
+  },
+  "usage_events": [
+    {
+      "timestamp": "2026-12-13T02:34:17Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_57",
+      "prompt_tokens": 3386,
+      "output_tokens": 309,
+      "thoughts_tokens": 207,
+      "billable_output_tokens": 516,
+      "cached_tokens": 0,
+      "total_tokens": 3902,
+      "estimated_cost_usd": 0.0023058,
+      "latency_ms": 2594
+    },
+    {
+      "timestamp": "2026-12-13T02:35:09Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_57",
+      "prompt_tokens": 10503,
+      "output_tokens": 845,
+      "thoughts_tokens": 2222,
+      "billable_output_tokens": 3067,
+      "cached_tokens": 0,
+      "total_tokens": 13570,
+      "estimated_cost_usd": 0.0108184,
+      "latency_ms": 9223
+    },
+    {
+      "timestamp": "2026-12-13T02:35:13Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_57",
+      "prompt_tokens": 13595,
+      "output_tokens": 819,
+      "thoughts_tokens": 123,
+      "billable_output_tokens": 942,
+      "cached_tokens": 10152,
+      "total_tokens": 14537,
+      "estimated_cost_usd": 0.00369246,
+      "latency_ms": 3560
+    }
+  ],
+  "total_prompt_tokens": 27484,
+  "total_output_tokens": 4525,
+  "total_cost_usd": 0.01681666
+}

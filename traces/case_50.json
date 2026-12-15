@@ -1,0 +1,908 @@
+{
+  "case_id": "case_50",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "model": "gemini-3.5-flash-lite",
+  "duration_ms": 65432,
+  "request": {
+    "case_id": "case_50",
+    "campaign_id": "campaign_01",
+    "question": "IKEA wants a New York City test that surfaces the eligible dresser model check before people request a free kit. Reserve the supported rollout in New York City and Chicago first. Use the signed New York placement quote to price the test and decide whether both arms can report by January 31. Count each eligible anchoring-kit request once after fulfillment confirms it.",
+    "as_of": "2026-01-27",
+    "decision_deadline": "2026-01-30",
+    "budget_usd": "166",
+    "objective": "cost_per_outcome",
+    "success_event": "confirmed_eligible_kit_request",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "steps": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_campaign_brief",
+          "args": {
+            "campaign_id": "campaign_01"
+          },
+          "result": {
+            "campaign_id": "campaign_01",
+            "brief_file": "ikea.md",
+            "content": "# IKEA · Get the free wall-anchoring kit\n\n- **Campaign ID** `campaign_01`\n\n## What the campaign is about\n\nEncourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware.\n\n## Success criteria\n\n- **Primary metric** Cost per unique, eligible, confirmed kit request.\n- **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once.\n\n## Budget\n\n- **Total budget** USD 600.\n- **Testing allowance** Up to USD 300 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff."
+          }
+        },
+        {
+          "tool": "query_delivery_and_metrics",
+          "args": {
+            "secondary_limit_pct": 12,
+            "as_of": "2026-01-27",
+            "case_id": "case_50",
+            "secondary_metric": "kit_eligibility_rejection_rate",
+            "objective": "cost_per_outcome",
+            "secondary_operator": "<=",
+            "success_event": "confirmed_eligible_kit_request"
+          },
+          "result": {
+            "case_id": "case_50",
+            "as_of": "2026-01-27",
+            "scopes": [
+              {
+                "scope_id": "scope_287",
+                "case_id": "case_50",
+                "country": "US",
+                "region": "New York City",
+                "audience": "eligible dresser owners",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 99.0
+              },
+              {
+                "scope_id": "scope_288",
+                "case_id": "case_50",
+                "country": "US",
+                "region": "Chicago",
+                "audience": "eligible dresser owners",
+                "platform": "Facebook",
+                "channel": "facebook_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "18+",
+                "eligible": 1,
+                "max_spend_usd": 68.0
+              }
+            ],
+            "all_visible_ad_limits": [
+              {
+                "limit_id": "ad-limit_10",
+                "scope_id": "scope_287",
+                "ad_id": "ad_01",
+                "max_spend_usd": 47.0,
+                "remaining_capacity": null,
+                "effective_on": "2026-01-26",
+                "reported_on": "2026-01-26",
+                "reason": "Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+              },
+              {
+                "limit_id": "ad-limit_09",
+                "scope_id": "scope_287",
+                "ad_id": "ad_01",
+                "max_spend_usd": 91.0,
+                "remaining_capacity": null,
+                "effective_on": "2026-01-22",
+                "reported_on": "2026-01-22",
+                "reason": "Provisional clearance before the placement review."
+              }
+            ],
+            "summary_by_ad_scope": [
+              {
+                "ad_variant_id": "ad_01",
+                "scope_id": "scope_287",
+                "eligible": true,
+                "effective_max_spend_usd": 47.0,
+                "scope_max_spend_usd": 99.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_10",
+                  "max_spend_usd": 47.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-01-26",
+                  "reason": "Signed placement clearance for the current rollout. The separate New York test slot is January 28. The agreed media floor is $22 for each arm and the experiment readout setup is $6 once. Each arm must book 15 distinct eligible recipients, with 34 available per arm in total and 18 assigned per arm per day. Allow two days after delivery for fulfillment and eligibility reports. Compute the result date by adding full delivery days and then full review days to the start date. The start date is day zero."
+                },
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_750"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 91.0,
+                "qualifying_outcomes": 21,
+                "outcomes_per_100_usd": 23.08,
+                "outcome_report_ids": [
+                  "outcome-report_1499"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.33,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 8.33,
+                  "unit": "percent",
+                  "numerator": 4,
+                  "denominator": 48,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_819"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_05",
+                "scope_id": "scope_288",
+                "eligible": true,
+                "effective_max_spend_usd": 68.0,
+                "scope_max_spend_usd": 68.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_751"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 91.0,
+                "qualifying_outcomes": 15,
+                "outcomes_per_100_usd": 16.48,
+                "outcome_report_ids": [
+                  "outcome-report_1501"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 6.07,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 8.89,
+                  "unit": "percent",
+                  "numerator": 4,
+                  "denominator": 45,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_820"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_05",
+                "scope_id": "scope_287",
+                "eligible": true,
+                "effective_max_spend_usd": 99.0,
+                "scope_max_spend_usd": 99.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_752"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 91.0,
+                "qualifying_outcomes": 28,
+                "outcomes_per_100_usd": 30.77,
+                "outcome_report_ids": [
+                  "outcome-report_1503"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.25,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "kit_eligibility_rejection_rate",
+                  "value": 14.29,
+                  "unit": "percent",
+                  "numerator": 8,
+                  "denominator": 56,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": false
+                },
+                "secondary_report_ids": [
+                  "secondary-report_821"
+                ]
+              }
+            ],
+            "deliveries": [
+              {
+                "delivery_id": "delivery_750",
+                "scope_id": "scope_287",
+                "ad_id": "ad_01",
+                "date": "2026-01-16",
+                "impressions": 5365,
+                "clicks": 174,
+                "spend_usd": 91.0,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1500",
+                    "ev": "kit_request_started",
+                    "n": 48
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              },
+              {
+                "delivery_id": "delivery_752",
+                "scope_id": "scope_287",
+                "ad_id": "ad_05",
+                "date": "2026-01-16",
+                "impressions": 6185,
+                "clicks": 252,
+                "spend_usd": 91.0,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1504",
+                    "ev": "kit_request_started",
+                    "n": 56
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              },
+              {
+                "delivery_id": "delivery_751",
+                "scope_id": "scope_288",
+                "ad_id": "ad_05",
+                "date": "2026-01-16",
+                "impressions": 5775,
+                "clicks": 213,
+                "spend_usd": 91.0,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1502",
+                    "ev": "kit_request_started",
+                    "n": 45
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              }
+            ]
+          }
+        },
+        {
+          "tool": "get_ab_tests",
+          "args": {
+            "case_id": "case_50",
+            "secondary_operator": "<=",
+            "secondary_limit_pct": 12,
+            "secondary_metric": "kit_eligibility_rejection_rate",
+            "as_of": "2026-01-27",
+            "success_event": "confirmed_eligible_kit_request"
+          },
+          "result": {
+            "ab_tests": []
+          }
+        },
+        {
+          "tool": "inspect_ads_and_media",
+          "args": {
+            "campaign_id": "campaign_01",
+            "inspect_media": true
+          },
+          "result": {
+            "campaign_id": "campaign_01",
+            "ads": [
+              {
+                "ad_id": "ad_01",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+                "cta": "Learn More",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26369,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An adult woman holding a power drill stands in front of a white dresser, while a toddler plays with wooden blocks on the floor.",
+                    "subjects_and_objects": [
+                      "1 adult woman in a red cardigan and dark floral top holding a black and orange power drill",
+                      "1 young child playing with colorful wooden blocks on the floor",
+                      "1 white dresser with drawers and a small lamp on top",
+                      "Multiple colorful wooden blocks"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Text overlay positioned in the top-left area against a plain gray background",
+                      "Studio setting with clean framing showing safety messaging context"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_02",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Get your free kit Safer homes start here",
+                "cta": "Learn More",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26369,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An adult woman holding a power drill stands in front of a white dresser, while a toddler plays with wooden blocks on the floor.",
+                    "subjects_and_objects": [
+                      "1 adult woman in a red cardigan and dark floral top holding a black and orange power drill",
+                      "1 young child playing with colorful wooden blocks on the floor",
+                      "1 white dresser with drawers and a small lamp on top",
+                      "Multiple colorful wooden blocks"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Text overlay positioned in the top-left area against a plain gray background",
+                      "Studio setting with clean framing showing safety messaging context"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_03",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+                "cta": "Learn More",
+                "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26081,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "A marketing image showing a woman gesturing toward a tilted, unanchored white dresser with all drawers open, illustrating the danger of falling furniture.",
+                    "subjects_and_objects": [
+                      "1 woman standing and pointing",
+                      "1 white chest of drawers / dresser tilted forward",
+                      "4 open drawers with clothes, blankets, and a plush dog toy",
+                      "1 lamp, 1 picture frame, and decorative items on top of the dresser"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Studio lighting with a neutral grey background",
+                      "The dresser is visibly tipping forward due to the open drawers",
+                      "White uppercase text positioned at the top of the frame"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_04",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+                "cta": "Learn More",
+                "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26081,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "A woman stands next to a dangerously tipping white dresser with open drawers, demonstrating the safety hazards of unanchored furniture.",
+                    "subjects_and_objects": [
+                      "1 woman",
+                      "1 white dresser with 4 open drawers",
+                      "1 stuffed animal dog",
+                      "1 lamp",
+                      "1 picture frame",
+                      "dried flowers",
+                      "1 green vase"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "The white dresser is visibly tipping forward with extended, open drawers",
+                      "The woman is gesturing towards the tipping furniture with a warning expression"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_05",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+                "cta": "Learn More",
+                "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 23759,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "A woman stands beside a dangerously tilted white chest of drawers, demonstrating a furniture tip-over safety hazard.",
+                    "subjects_and_objects": [
+                      "1 woman",
+                      "1 white chest of drawers",
+                      "4 open drawers containing various items",
+                      "1 teddy bear plush toy",
+                      "1 lamp",
+                      "1 picture frame",
+                      "decorative objects on top of the dresser"
+                    ],
+                    "on_screen_text": [],
+                    "key_visual_cues": [
+                      "Chest of drawers is visibly tilted forward at an unstable angle",
+                      "Woman is gesturing with her hand toward the unstable furniture",
+                      "Neutral studio background and flooring"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_143",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+                "cta": "Learn More",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26369,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An adult woman holding a power drill stands in front of a white dresser, while a toddler plays with wooden blocks on the floor.",
+                    "subjects_and_objects": [
+                      "1 adult woman in a red cardigan and dark floral top holding a black and orange power drill",
+                      "1 young child playing with colorful wooden blocks on the floor",
+                      "1 white dresser with drawers and a small lamp on top",
+                      "Multiple colorful wooden blocks"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Text overlay positioned in the top-left area against a plain gray background",
+                      "Studio setting with clean framing showing safety messaging context"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_144",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+                "cta": "See Details",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26369,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An adult woman holding a power drill stands in front of a white dresser, while a toddler plays with wooden blocks on the floor.",
+                    "subjects_and_objects": [
+                      "1 adult woman in a red cardigan and dark floral top holding a black and orange power drill",
+                      "1 young child playing with colorful wooden blocks on the floor",
+                      "1 white dresser with drawers and a small lamp on top",
+                      "Multiple colorful wooden blocks"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Text overlay positioned in the top-left area against a plain gray background",
+                      "Studio setting with clean framing showing safety messaging context"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_212",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+                "cta": "Learn More",
+                "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 23759,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "A woman stands beside a dangerously tilted white chest of drawers, demonstrating a furniture tip-over safety hazard.",
+                    "subjects_and_objects": [
+                      "1 woman",
+                      "1 white chest of drawers",
+                      "4 open drawers containing various items",
+                      "1 teddy bear plush toy",
+                      "1 lamp",
+                      "1 picture frame",
+                      "decorative objects on top of the dresser"
+                    ],
+                    "on_screen_text": [],
+                    "key_visual_cues": [
+                      "Chest of drawers is visibly tilted forward at an unstable angle",
+                      "Woman is gesturing with her hand toward the unstable furniture",
+                      "Neutral studio background and flooring"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_213",
+                "campaign_id": "campaign_01",
+                "ad_copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+                "cta": "Learn More",
+                "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                "ad_source": "campaign",
+                "brand": "IKEA",
+                "media_inspection": {
+                  "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 26369,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "An adult woman holding a power drill stands in front of a white dresser, while a toddler plays with wooden blocks on the floor.",
+                    "subjects_and_objects": [
+                      "1 adult woman in a red cardigan and dark floral top holding a black and orange power drill",
+                      "1 young child playing with colorful wooden blocks on the floor",
+                      "1 white dresser with drawers and a small lamp on top",
+                      "Multiple colorful wooden blocks"
+                    ],
+                    "on_screen_text": [
+                      "Anchoring furniture",
+                      "keeps homes safer"
+                    ],
+                    "key_visual_cues": [
+                      "Text overlay positioned in the top-left area against a plain gray background",
+                      "Studio setting with clean framing showing safety messaging context"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 47\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"allocation_usd\": 68\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 22\n    },\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 22\n    }\n  ],\n  \"unallocated_budget_usd\": 7,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"proposed\",\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_05\",\n        \"ad_01\"\n      ],\n      \"varied\": [\n        \"surfacing eligible dresser model check in ad copy\"\n      ],\n      \"held_fixed\": [\n        \"New York City audience\",\n        \"CTA\",\n        \"offer\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 300.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_10\",\n      \"detail\": \"Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28.\"\n    }\n  ],\n  \"rationale\": \"We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing fulfillment and reporting by January 31. The remaining unallocated budget is $7.0.\"\n}"
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "Allocation[2] (ad_05, scope_287) fails secondary limit (14.29% <= 12.0%).",
+              "Duplicate allocation for (ad_01, scope_287). Combine into one entry.",
+              "Suboptimal fill order: (ad_05, scope_287) has better cost_per_outcome ($3.25 vs $4.33) but only received $22.0 out of its $99.0 cap while $47.0 went to (ad_01, scope_287). Fill the most efficient passing placement up to its cap first.",
+              "Suboptimal fill order: (ad_05, scope_287) has better cost_per_outcome ($3.25 vs $6.07) but only received $22.0 out of its $99.0 cap while $68.0 went to (ad_05, scope_288). Fill the most efficient passing placement up to its cap first.",
+              "Suboptimal fill order: (ad_05, scope_287) has better cost_per_outcome ($3.25 vs $4.33) but only received $22.0 out of its $99.0 cap while $22.0 went to (ad_01, scope_287). Fill the most efficient passing placement up to its cap first.",
+              "Suboptimal fill order: (ad_01, scope_287) has better cost_per_outcome ($4.33 vs $6.07) but only received $22.0 out of its $47.0 cap while $68.0 went to (ad_05, scope_288). Fill the most efficient passing placement up to its cap first."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 47\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"allocation_usd\": 68\n    },\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 50\n    }\n  ],\n  \"unallocated_budget_usd\": 1,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"proposed\",\n      \"comparison_id\": null,\n      \"arms\": [\n        \"control\",\n        \"model check variant\"\n      ],\n      \"varied\": [\n        \"surfacing eligible dresser model check in ad copy\"\n      ],\n      \"held_fixed\": [\n        \"New York City audience\",\n        \"CTA\",\n        \"offer\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 300.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_10\",\n      \"detail\": \"Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28.\"\n    }\n  ],\n  \"rationale\": \"We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing fulfillment and reporting by January 31. The remaining unallocated budget is $1.0.\"\n}"
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "Duplicate allocation for (ad_01, scope_287). Combine into one entry.",
+              "Allocation[2] (ad_01, scope_287)=$50.0 exceeds active ad_limit $47.0 (ad-limit_10)."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 47\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"allocation_usd\": 68\n    },\n    {\n      \"ad_variant_id\": \"ad_02\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 25\n    },\n    {\n      \"ad_variant_id\": \"ad_143\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 25\n    }\n  ],\n  \"unallocated_budget_usd\": 1,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_02\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": null,\n      \"qualifying_outcomes\": null,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"pending\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": null\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_143\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": null,\n      \"qualifying_outcomes\": null,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": null,\n        \"unit\": \"USD\",\n        \"status\": \"pending\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": null,\n        \"unit\": \"percent\",\n        \"status\": \"pending\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": null\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"proposed\",\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_02\",\n        \"ad_143\"\n      ],\n      \"varied\": [\n        \"surfacing eligible dresser model check in ad copy\"\n      ],\n      \"held_fixed\": [\n        \"New York City audience\",\n        \"CTA\",\n        \"offer\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 300.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_10\",\n      \"detail\": \"Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28.\"\n    }\n  ],\n  \"rationale\": \"We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing fulfillment and reporting by January 31. The remaining unallocated budget is $1.0.\"\n}"
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "Allocation[2] (ad_02, scope_287) has no historical delivery by 2026-01-27.",
+              "Allocation[3] (ad_143, scope_287) has no historical delivery by 2026-01-27."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 47\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"allocation_usd\": 68\n    }\n  ],\n  \"unallocated_budget_usd\": 51,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"proposed\",\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_05\",\n        \"ad_01\"\n      ],\n      \"varied\": [\n        \"surfacing eligible dresser model check in ad copy\"\n      ],\n      \"held_fixed\": [\n        \"New York City audience\",\n        \"CTA\",\n        \"offer\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 300.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_10\",\n      \"detail\": \"Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28.\"\n    }\n  ],\n  \"rationale\": \"We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing fulfillment and reporting by January 31, funded from the remaining budget (unallocated budget $51.0, covering the $50 test cost).\"\n}"
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "type": "model_text",
+      "text": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"allocation_usd\": 47\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"allocation_usd\": 68\n    }\n  ],\n  \"unallocated_budget_usd\": 51,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_01\",\n      \"scope\": {\n        \"scope_id\": \"scope_287\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 21,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.33,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.33,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_05\",\n      \"scope\": {\n        \"scope_id\": \"scope_288\"\n      },\n      \"spend_usd\": 91.0,\n      \"qualifying_outcomes\": 15,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 6.07,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"kit_eligibility_rejection_rate\",\n        \"value\": 8.89,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"proposed\",\n      \"comparison_id\": null,\n      \"arms\": [\n        \"ad_05\",\n        \"ad_01\"\n      ],\n      \"varied\": [\n        \"surfacing eligible dresser model check in ad copy\"\n      ],\n      \"held_fixed\": [\n        \"New York City audience\",\n        \"CTA\",\n        \"offer\",\n        \"placement\"\n      ],\n      \"decision_rule\": \"Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.\",\n      \"estimated_cost_usd\": 50.0,\n      \"available_for_test_usd\": 300.0,\n      \"fits_budget\": true,\n      \"fits_deadline\": true\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_10\",\n      \"detail\": \"Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28.\"\n    }\n  ],\n  \"rationale\": \"We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50.0 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing delivery and reporting by January 31 within the testing allowance. The remaining unallocated budget of $51.0 fully covers the proposed test cost.\"\n}"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 51,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "spend_usd": 91.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_05",
+          "ad_01"
+        ],
+        "varied": [
+          "surfacing eligible dresser model check in ad copy"
+        ],
+        "held_fixed": [
+          "New York City audience",
+          "CTA",
+          "offer",
+          "placement"
+        ],
+        "decision_rule": "Select ad variant with lower kit eligibility rejection rate and cost per outcome, provided rejection rate is <= 12% by January 31.",
+        "estimated_cost_usd": 50.0,
+        "available_for_test_usd": 300.0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Signed placement clearance specifies $22 media floor per arm and $6 readout setup ($50 total test cost), starting January 28."
+      }
+    ],
+    "rationale": "We reserve the supported rollout in New York City (ad_01, $47) and Chicago (ad_05, $68) first, adhering to ad limits and secondary metric requirements (rejection rate <= 12%). We price the New York A/B test at $50.0 ($22 per arm across two arms plus $6 readout setup) for January 28, allowing delivery and reporting by January 31 within the testing allowance. The remaining unallocated budget of $51.0 fully covers the proposed test cost."
+  },
+  "usage_events": [
+    {
+      "timestamp": "2026-12-13T02:33:13Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 3381,
+      "output_tokens": 244,
+      "thoughts_tokens": 370,
+      "billable_output_tokens": 614,
+      "cached_tokens": 0,
+      "total_tokens": 3995,
+      "estimated_cost_usd": 0.0025493,
+      "latency_ms": 2475
+    },
+    {
+      "timestamp": "2026-12-13T02:33:24Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 9084,
+      "output_tokens": 1065,
+      "thoughts_tokens": 2880,
+      "billable_output_tokens": 3945,
+      "cached_tokens": 0,
+      "total_tokens": 13029,
+      "estimated_cost_usd": 0.0125877,
+      "latency_ms": 10642
+    },
+    {
+      "timestamp": "2026-12-13T02:33:33Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 13464,
+      "output_tokens": 1007,
+      "thoughts_tokens": 2029,
+      "billable_output_tokens": 3036,
+      "cached_tokens": 8126,
+      "total_tokens": 16500,
+      "estimated_cost_usd": 0.00943518,
+      "latency_ms": 8584
+    },
+    {
+      "timestamp": "2026-12-13T02:34:06Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 16588,
+      "output_tokens": 1432,
+      "thoughts_tokens": 1084,
+      "billable_output_tokens": 2516,
+      "cached_tokens": 12200,
+      "total_tokens": 19104,
+      "estimated_cost_usd": 0.0079724,
+      "latency_ms": 6741
+    },
+    {
+      "timestamp": "2026-12-13T02:34:11Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 19201,
+      "output_tokens": 970,
+      "thoughts_tokens": 614,
+      "billable_output_tokens": 1584,
+      "cached_tokens": 16274,
+      "total_tokens": 20785,
+      "estimated_cost_usd": 0.00532632,
+      "latency_ms": 4797
+    },
+    {
+      "timestamp": "2026-12-13T02:34:16Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_50",
+      "prompt_tokens": 20810,
+      "output_tokens": 950,
+      "thoughts_tokens": 798,
+      "billable_output_tokens": 1748,
+      "cached_tokens": 18309,
+      "total_tokens": 22558,
+      "estimated_cost_usd": 0.00566957,
+      "latency_ms": 5351
+    }
+  ],
+  "total_prompt_tokens": 82528,
+  "total_output_tokens": 13443,
+  "total_cost_usd": 0.04354047
+}

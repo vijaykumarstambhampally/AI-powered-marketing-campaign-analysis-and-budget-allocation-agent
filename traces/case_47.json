@@ -1,0 +1,627 @@
+{
+  "case_id": "case_47",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "model": "gemini-3.5-flash-lite",
+  "duration_ms": 10118,
+  "request": {
+    "case_id": "case_47",
+    "campaign_id": "campaign_13",
+    "question": "The account team credits a single creative edit for the improvement in first verified two-channel cross-posts. What can we claim and where could we repeat it? A workspace counts once its first announcement is confirmed live on both assigned channels.",
+    "as_of": "2026-04-10",
+    "decision_deadline": "2026-04-13",
+    "budget_usd": "135",
+    "objective": "cost_per_outcome",
+    "success_event": "first_confirmed_two_channel_cross_post",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "12"
+  },
+  "steps": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_campaign_brief",
+          "args": {
+            "campaign_id": "campaign_13"
+          },
+          "result": {
+            "campaign_id": "campaign_13",
+            "brief_file": "fanout.md",
+            "content": "# Fanout · Publish the first cross-post\n\n- **Campaign ID** `campaign_13`\n\n## What the campaign is about\n\nHelp small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout.\n\n## Success criteria\n\n- **Primary metric** Cost per first confirmed cross-post.\n- **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.\n\n## Budget\n\n- **Total budget** USD 560.\n- **Testing allowance** Up to USD 280 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle."
+          }
+        },
+        {
+          "tool": "query_delivery_and_metrics",
+          "args": {
+            "secondary_limit_pct": 12,
+            "success_event": "first_confirmed_two_channel_cross_post",
+            "outcome_value_usd": null,
+            "as_of": "2026-04-10",
+            "objective": "cost_per_outcome",
+            "case_id": "case_47",
+            "incentive_cost_usd": null,
+            "secondary_metric": "two_channel_publication_failure_rate",
+            "secondary_operator": "<="
+          },
+          "result": {
+            "case_id": "case_47",
+            "as_of": "2026-04-10",
+            "scopes": [
+              {
+                "scope_id": "scope_177",
+                "case_id": "case_47",
+                "country": "US",
+                "region": "US Eastern",
+                "audience": "Small marketing teams writing their first cross-post",
+                "platform": "Fanout",
+                "channel": "workspace_home_prompt",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 1,
+                "max_spend_usd": 135.0
+              },
+              {
+                "scope_id": "scope_178",
+                "case_id": "case_47",
+                "country": "US",
+                "region": "US Pacific",
+                "audience": "Small marketing teams writing their first cross-post",
+                "platform": "Fanout",
+                "channel": "workspace_home_prompt",
+                "device": "desktop",
+                "os": "web",
+                "language": "en-US",
+                "age_band": "18-24",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "all_visible_ad_limits": [],
+            "summary_by_ad_scope": [
+              {
+                "ad_variant_id": "ad_162",
+                "scope_id": "scope_177",
+                "eligible": true,
+                "effective_max_spend_usd": 135.0,
+                "scope_max_spend_usd": 135.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_600"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 453.12,
+                "qualifying_outcomes": 104,
+                "outcomes_per_100_usd": 22.95,
+                "outcome_report_ids": [
+                  "outcome-report_1256"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 4.36,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "two_channel_publication_failure_rate",
+                  "value": 10.75,
+                  "unit": "percent",
+                  "numerator": 40,
+                  "denominator": 372,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_692"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_58",
+                "scope_id": "scope_177",
+                "eligible": true,
+                "effective_max_spend_usd": 135.0,
+                "scope_max_spend_usd": 135.0,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_599"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 453.12,
+                "qualifying_outcomes": 48,
+                "outcomes_per_100_usd": 10.59,
+                "outcome_report_ids": [
+                  "outcome-report_1254"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 9.44,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "two_channel_publication_failure_rate",
+                  "value": 11.24,
+                  "unit": "percent",
+                  "numerator": 40,
+                  "denominator": 356,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_691"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_61",
+                "scope_id": "scope_178",
+                "eligible": false,
+                "effective_max_spend_usd": 0.0,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_601"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 385.16,
+                "qualifying_outcomes": 124,
+                "outcomes_per_100_usd": 32.19,
+                "outcome_report_ids": [
+                  "outcome-report_1258"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "cost_per_outcome",
+                  "value": 3.11,
+                  "unit": "USD",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "two_channel_publication_failure_rate",
+                  "value": 11.11,
+                  "unit": "percent",
+                  "numerator": 44,
+                  "denominator": 396,
+                  "window_days": 3,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 12.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_693"
+                ]
+              }
+            ],
+            "deliveries": [
+              {
+                "delivery_id": "delivery_600",
+                "scope_id": "scope_177",
+                "ad_id": "ad_162",
+                "date": "2025-10-11",
+                "impressions": 28189,
+                "clicks": 1407,
+                "spend_usd": 453.12,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1255",
+                    "ev": "announcement_scheduled",
+                    "n": 649
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "ab": [
+                  {
+                    "comparison_id": "ab-test_47",
+                    "arm_id": "arm_02",
+                    "reported_on": "2025-10-20"
+                  }
+                ]
+              },
+              {
+                "delivery_id": "delivery_599",
+                "scope_id": "scope_177",
+                "ad_id": "ad_58",
+                "date": "2025-10-11",
+                "impressions": 28189,
+                "clicks": 911,
+                "spend_usd": 453.12,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1253",
+                    "ev": "announcement_scheduled",
+                    "n": 492
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "ab": [
+                  {
+                    "comparison_id": "ab-test_47",
+                    "arm_id": "arm_01",
+                    "reported_on": "2025-10-20"
+                  }
+                ]
+              },
+              {
+                "delivery_id": "delivery_601",
+                "scope_id": "scope_178",
+                "ad_id": "ad_61",
+                "date": "2025-10-11",
+                "impressions": 32278,
+                "clicks": 1738,
+                "spend_usd": 385.16,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1257",
+                    "ev": "announcement_scheduled",
+                    "n": 934
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false
+              }
+            ]
+          }
+        },
+        {
+          "tool": "get_ab_tests",
+          "args": {
+            "secondary_limit_pct": 12,
+            "as_of": "2026-04-10",
+            "success_event": "first_confirmed_two_channel_cross_post",
+            "case_id": "case_47",
+            "secondary_operator": "<=",
+            "secondary_metric": "two_channel_publication_failure_rate"
+          },
+          "result": {
+            "ab_tests": [
+              {
+                "comparison_id": "ab-test_47",
+                "arms": [
+                  {
+                    "arm_id": "arm_01",
+                    "ad_ids": [
+                      "ad_58"
+                    ],
+                    "scope_ids": [
+                      "scope_177"
+                    ],
+                    "delivery_ids": [
+                      "delivery_599"
+                    ],
+                    "assignment_method": "Arm A drew its control group at random from “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+                    "changed_element": "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout control ran on workspace home prompt in US Eastern on 2025-10-11.",
+                    "reported_on": "2025-10-20",
+                    "spend_usd": 453.12,
+                    "impressions": 28189,
+                    "clicks": 911,
+                    "qualifying_outcomes": 48,
+                    "cost_per_outcome_usd": 9.44,
+                    "outcome_report_ids": [
+                      "outcome-report_1254"
+                    ],
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 356,
+                    "secondary_rate_pct": 11.24,
+                    "meets_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_691"
+                    ]
+                  },
+                  {
+                    "arm_id": "arm_02",
+                    "ad_ids": [
+                      "ad_162"
+                    ],
+                    "scope_ids": [
+                      "scope_177"
+                    ],
+                    "delivery_ids": [
+                      "delivery_600"
+                    ],
+                    "assignment_method": "Arm B received a randomized share of “Small marketing teams writing their first cross-post”. Fanout ran this ad in US Eastern on 2025-10-11.",
+                    "changed_element": "This is the Fanout treatment in US Eastern. The caption opens with “Open the preview and check both publishing destinations.” The button reads “Schedule a test post”. Added an opening line to the existing ad copy.",
+                    "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fanout treatment ran on workspace home prompt in US Eastern on 2025-10-11.",
+                    "reported_on": "2025-10-20",
+                    "spend_usd": 453.12,
+                    "impressions": 28189,
+                    "clicks": 1407,
+                    "qualifying_outcomes": 104,
+                    "cost_per_outcome_usd": 4.36,
+                    "outcome_report_ids": [
+                      "outcome-report_1256"
+                    ],
+                    "secondary_numerator": 40,
+                    "secondary_denominator": 372,
+                    "secondary_rate_pct": 10.75,
+                    "meets_limit": true,
+                    "secondary_report_ids": [
+                      "secondary-report_692"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "tool": "inspect_ads_and_media",
+          "args": {
+            "inspect_media": true,
+            "campaign_id": "campaign_13"
+          },
+          "result": {
+            "campaign_id": "campaign_13",
+            "ads": [
+              {
+                "ad_id": "ad_162",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_163",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar",
+                "cta": "Learn More",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_58",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Schedule a test post\nOpen on the calendar",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_59",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Schedule a test post\nOpen on the calendar\nScheduling checklist",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_60",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Schedule a test post\nOpen on the scheduled post preview",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_61",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              },
+              {
+                "ad_id": "ad_62",
+                "campaign_id": "campaign_13",
+                "ad_copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+                "cta": "Schedule a test post",
+                "media_path": "",
+                "ad_source": "campaign",
+                "brand": "Fanout"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_162\",\n      \"scope\": {\n        \"scope_id\": \"scope_177\"\n      },\n      \"allocation_usd\": 135.0\n    }\n  ],\n  \"unallocated_budget_usd\": 0.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_162\",\n      \"scope\": {\n        \"scope_id\": \"scope_177\"\n      },\n      \"spend_usd\": 453.12,\n      \"qualifying_outcomes\": 104,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 4.36,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"two_channel_publication_failure_rate\",\n        \"value\": 10.75,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_58\",\n      \"scope\": {\n        \"scope_id\": \"scope_177\"\n      },\n      \"spend_usd\": 453.12,\n      \"qualifying_outcomes\": 48,\n      \"primary\": {\n        \"name\": \"cost_per_outcome\",\n        \"value\": 9.44,\n        \"unit\": \"USD\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"two_channel_publication_failure_rate\",\n        \"value\": 11.24,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 12.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [\n    {\n      \"status\": \"analyzed\",\n      \"comparison_id\": \"ab-test_47\",\n      \"arms\": [\n        \"arm_01\",\n        \"arm_02\"\n      ],\n      \"varied\": [\n        \"opening caption line added\"\n      ],\n      \"held_fixed\": [\n        \"audience eligibility\",\n        \"platform and placement\",\n        \"delivery dates\",\n        \"media asset\",\n        \"offer\",\n        \"original body copy\",\n        \"CTA label\",\n        \"total arm spend\"\n      ],\n      \"finding\": \"Adding the opening caption line in arm_02 (ad_162) improved cost per outcome from $9.44 to $4.36 and increased qualifying outcomes from 48 to 104 while maintaining the secondary failure rate within the 12% limit (10.75%).\"\n    }\n  ],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"outcome-report_1256\",\n      \"detail\": \"ad_162 achieved 104 qualifying outcomes with a cost per outcome of $4.36 in scope_177.\"\n    },\n    {\n      \"source_id\": \"secondary-report_692\",\n      \"detail\": \"ad_162 recorded a two-channel publication failure rate of 10.75% (40/372), meeting the <=12% limit.\"\n    },\n    {\n      \"source_id\": \"ab-test_47\",\n      \"detail\": \"A/B test compared ad_58 (control) and ad_162 (treatment) in US Eastern, demonstrating the efficacy of the creative edit.\"\n    }\n  ],\n  \"rationale\": \"We can claim that adding the opening caption line ('Open the preview and check both publishing destinations.') to ad_162 successfully improved first confirmed two-channel cross-posts, dropping cost per outcome from $9.44 (ad_58) to $4.36 while keeping the publication failure rate at 10.75% (within the 12% limit). We can repeat this winning creative in eligible scopes such as US Eastern (scope_177) by allocating the full $135 budget to ad_162, while US Pacific (scope_178) remains ineligible.\"\n}"
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "model_text",
+      "text": "CONFIRMED"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_47",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening caption line added"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Adding the opening caption line in arm_02 (ad_162) improved cost per outcome from $9.44 to $4.36 and increased qualifying outcomes from 48 to 104 while maintaining the secondary failure rate within the 12% limit (10.75%)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1256",
+        "detail": "ad_162 achieved 104 qualifying outcomes with a cost per outcome of $4.36 in scope_177."
+      },
+      {
+        "source_id": "secondary-report_692",
+        "detail": "ad_162 recorded a two-channel publication failure rate of 10.75% (40/372), meeting the <=12% limit."
+      },
+      {
+        "source_id": "ab-test_47",
+        "detail": "A/B test compared ad_58 (control) and ad_162 (treatment) in US Eastern, demonstrating the efficacy of the creative edit."
+      }
+    ],
+    "rationale": "We can claim that adding the opening caption line ('Open the preview and check both publishing destinations.') to ad_162 successfully improved first confirmed two-channel cross-posts, dropping cost per outcome from $9.44 (ad_58) to $4.36 while keeping the publication failure rate at 10.75% (within the 12% limit). We can repeat this winning creative in eligible scopes such as US Eastern (scope_177) by allocating the full $135 budget to ad_162, while US Pacific (scope_178) remains ineligible."
+  },
+  "usage_events": [
+    {
+      "timestamp": "2026-12-13T02:32:50Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_47",
+      "prompt_tokens": 3361,
+      "output_tokens": 265,
+      "thoughts_tokens": 300,
+      "billable_output_tokens": 565,
+      "cached_tokens": 0,
+      "total_tokens": 3926,
+      "estimated_cost_usd": 0.0024208,
+      "latency_ms": 2436
+    },
+    {
+      "timestamp": "2026-12-13T02:32:56Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_47",
+      "prompt_tokens": 6866,
+      "output_tokens": 1086,
+      "thoughts_tokens": 1069,
+      "billable_output_tokens": 2155,
+      "cached_tokens": 0,
+      "total_tokens": 9021,
+      "estimated_cost_usd": 0.0074473,
+      "latency_ms": 5717
+    },
+    {
+      "timestamp": "2026-12-13T02:32:58Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_47",
+      "prompt_tokens": 9046,
+      "output_tokens": 3,
+      "thoughts_tokens": 148,
+      "billable_output_tokens": 151,
+      "cached_tokens": 6070,
+      "total_tokens": 9197,
+      "estimated_cost_usd": 0.0014524,
+      "latency_ms": 1933
+    }
+  ],
+  "total_prompt_tokens": 19273,
+  "total_output_tokens": 2871,
+  "total_cost_usd": 0.0113205
+}

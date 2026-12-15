@@ -1,0 +1,1090 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "model": "gemini-3.5-flash-lite",
+  "duration_ms": 14927,
+  "request": {
+    "case_id": "case_54",
+    "campaign_id": "campaign_09",
+    "question": "Samsung can take one California Fold8 switcher booking before the return-window review. Which signed booking supports more retained orders after you check the returns ceiling? Count one paid and fulfilled Fold8 switcher order per eligible household if kept through the return window. Book at most one complete block at its signed amount. No partial blocks. For each block, divide its quoted budget by the historical spend on that ad and multiply by the qualifying outcomes from that same delivery. Round the projected count down to a whole outcome. Use the settled historical secondary rate to check eligibility.",
+    "as_of": "2026-03-26",
+    "decision_deadline": "2026-03-29",
+    "budget_usd": "160",
+    "objective": "max_confirmed_outcomes",
+    "success_event": "retained_eligible_fold8_switcher_order",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "10"
+  },
+  "steps": [
+    {
+      "turn": 1,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_campaign_brief",
+          "args": {
+            "campaign_id": "campaign_09"
+          },
+          "result": {
+            "campaign_id": "campaign_09",
+            "brief_file": "samsung.md",
+            "content": "# Samsung · Make the Galaxy switch feel easier\n\n- **Campaign ID** `campaign_09`\n\n## What the campaign is about\n\nIncrease Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch.\n\n## Success criteria\n\n- **Primary metric** Cost per retained Fold8 switcher order.\n- **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.\n\n## Budget\n\n- **Total budget** USD 620.\n- **Testing allowance** Up to USD 310 of the total.\n- **Decision deadline** Within three days of the reporting cutoff and before the promotion changes."
+          }
+        },
+        {
+          "tool": "query_delivery_and_metrics",
+          "args": {
+            "secondary_operator": "<=",
+            "success_event": "retained_eligible_fold8_switcher_order",
+            "as_of": "2026-03-26",
+            "objective": "max_confirmed_outcomes",
+            "secondary_limit_pct": 10,
+            "case_id": "case_54",
+            "outcome_value_usd": null,
+            "secondary_metric": "eligible_fold8_return_rate",
+            "incentive_cost_usd": null
+          },
+          "result": {
+            "case_id": "case_54",
+            "as_of": "2026-03-26",
+            "scopes": [
+              {
+                "scope_id": "scope_336",
+                "case_id": "case_54",
+                "country": "US",
+                "region": "California",
+                "audience": "Phone switchers checking whether their chats and photos will transfer",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "iOS",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 1,
+                "max_spend_usd": 160.0
+              },
+              {
+                "scope_id": "scope_337",
+                "case_id": "case_54",
+                "country": "KR",
+                "region": "Seoul",
+                "audience": "Phone switchers checking whether their chats and photos will transfer",
+                "platform": "YouTube",
+                "channel": "youtube_in_feed",
+                "device": "mobile",
+                "os": "Android",
+                "language": "en-US",
+                "age_band": "35-54",
+                "eligible": 0,
+                "max_spend_usd": null
+              }
+            ],
+            "all_visible_ad_limits": [
+              {
+                "limit_id": "ad-limit_713",
+                "scope_id": "scope_336",
+                "ad_id": "ad_41",
+                "max_spend_usd": 150.0,
+                "remaining_capacity": null,
+                "effective_on": "2026-03-25",
+                "reported_on": "2026-03-25",
+                "reason": "Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+              },
+              {
+                "limit_id": "ad-limit_715",
+                "scope_id": "scope_336",
+                "ad_id": "ad_42",
+                "max_spend_usd": 71.0,
+                "remaining_capacity": null,
+                "effective_on": "2026-03-25",
+                "reported_on": "2026-03-25",
+                "reason": "Signed indivisible booking for the next flight: $71 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+              },
+              {
+                "limit_id": "ad-limit_714",
+                "scope_id": "scope_336",
+                "ad_id": "ad_41",
+                "max_spend_usd": 156.0,
+                "remaining_capacity": null,
+                "effective_on": "2026-03-23",
+                "reported_on": "2026-03-23",
+                "reason": "Earlier provisional booking quote. The signed quote supersedes it."
+              }
+            ],
+            "summary_by_ad_scope": [
+              {
+                "ad_variant_id": "ad_42",
+                "scope_id": "scope_336",
+                "eligible": true,
+                "effective_max_spend_usd": 71.0,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_715",
+                  "max_spend_usd": 71.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-03-25",
+                  "reason": "Signed indivisible booking for the next flight: $71 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_826"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 1453.08,
+                "qualifying_outcomes": 156,
+                "outcomes_per_100_usd": 10.74,
+                "outcome_report_ids": [
+                  "outcome-report_1653"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 156,
+                  "unit": "count",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.41,
+                  "unit": "percent",
+                  "numerator": 72,
+                  "denominator": 972,
+                  "window_days": 7,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_895"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_41",
+                "scope_id": "scope_336",
+                "eligible": true,
+                "effective_max_spend_usd": 150.0,
+                "scope_max_spend_usd": 160.0,
+                "active_ad_limit": {
+                  "limit_id": "ad-limit_713",
+                  "max_spend_usd": 150.0,
+                  "remaining_capacity": null,
+                  "effective_on": "2026-03-25",
+                  "reason": "Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+                },
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_825"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 1453.08,
+                "qualifying_outcomes": 108,
+                "outcomes_per_100_usd": 7.43,
+                "outcome_report_ids": [
+                  "outcome-report_1654"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 108,
+                  "unit": "count",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.63,
+                  "unit": "percent",
+                  "numerator": 90,
+                  "denominator": 1180,
+                  "window_days": 7,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_894"
+                ]
+              },
+              {
+                "ad_variant_id": "ad_41",
+                "scope_id": "scope_337",
+                "eligible": false,
+                "effective_max_spend_usd": 0.0,
+                "scope_max_spend_usd": null,
+                "active_ad_limit": null,
+                "upcoming_ad_limits": [],
+                "delivery_ids": [
+                  "delivery_827"
+                ],
+                "video_segment_delivery_ids": [],
+                "spend_usd": 1453.08,
+                "qualifying_outcomes": 288,
+                "outcomes_per_100_usd": 19.82,
+                "outcome_report_ids": [
+                  "outcome-report_1656"
+                ],
+                "outcome_status": "confirmed",
+                "outcome_settles_on": null,
+                "primary": {
+                  "name": "max_confirmed_outcomes",
+                  "value": 288,
+                  "unit": "count",
+                  "status": "confirmed"
+                },
+                "secondary": {
+                  "name": "eligible_fold8_return_rate",
+                  "value": 7.02,
+                  "unit": "percent",
+                  "numerator": 60,
+                  "denominator": 855,
+                  "window_days": 7,
+                  "status": "confirmed",
+                  "settles_on": null,
+                  "operator": "<=",
+                  "limit": 10.0,
+                  "meets_limit": true
+                },
+                "secondary_report_ids": [
+                  "secondary-report_896"
+                ]
+              }
+            ],
+            "deliveries": [
+              {
+                "delivery_id": "delivery_825",
+                "scope_id": "scope_336",
+                "ad_id": "ad_41",
+                "date": "2026-03-08",
+                "impressions": 120388,
+                "clicks": 3309,
+                "spend_usd": 1453.08,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1650",
+                    "ev": "featured_fold8_order_placed",
+                    "n": 1180
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "v_starts": 16140
+              },
+              {
+                "delivery_id": "delivery_826",
+                "scope_id": "scope_336",
+                "ad_id": "ad_42",
+                "date": "2026-03-08",
+                "impressions": 149825,
+                "clicks": 4276,
+                "spend_usd": 1453.08,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1652",
+                    "ev": "featured_fold8_order_placed",
+                    "n": 972
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "v_starts": 42936
+              },
+              {
+                "delivery_id": "delivery_827",
+                "scope_id": "scope_337",
+                "ad_id": "ad_41",
+                "date": "2026-03-08",
+                "impressions": 114191,
+                "clicks": 2519,
+                "spend_usd": 1453.08,
+                "funnel": [
+                  {
+                    "id": "outcome-report_1655",
+                    "ev": "featured_fold8_order_placed",
+                    "n": 855
+                  }
+                ],
+                "other_out": [],
+                "has_vs": false,
+                "v_starts": 24516
+              }
+            ]
+          }
+        },
+        {
+          "tool": "get_ab_tests",
+          "args": {
+            "secondary_limit_pct": 10,
+            "as_of": "2026-03-26",
+            "secondary_metric": "eligible_fold8_return_rate",
+            "case_id": "case_54",
+            "success_event": "retained_eligible_fold8_switcher_order",
+            "secondary_operator": "<="
+          },
+          "result": {
+            "ab_tests": []
+          }
+        },
+        {
+          "tool": "inspect_ads_and_media",
+          "args": {
+            "campaign_id": "campaign_09",
+            "inspect_media": true
+          },
+          "result": {
+            "campaign_id": "campaign_09",
+            "ads": [
+              {
+                "ad_id": "ad_156",
+                "campaign_id": "campaign_09",
+                "ad_copy": "See what happens to your group chats when you switch to the Fold8.\nCurious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 371425,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:15",
+                    "opening_shot": "A therapist listens to a man speaking. On-screen text reads 'SAMSUNG presents'.",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "Therapist talking to a man on a couch in a therapy room.",
+                        "on_screen_text": "SAMSUNG presents",
+                        "audio_or_voiceover": "What's holding you back?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:03-00:11",
+                        "visual": "Men in a group support session discussing messaging and green bubbles.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "He's worried about being the green bubble guy... No need to shame the green bubbles anymore...",
+                        "products_or_ui_shown": [
+                          "smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11-00:15",
+                        "visual": "Product shot of Samsung Galaxy phones on a table, followed by Samsung logo.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                        "audio_or_voiceover": "Upgrade to a better phone. Keep the group chats.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Fold8",
+                          "Samsung logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung presents",
+                      "Therapy session setup",
+                      "Green bubble discussion",
+                      "Samsung Galaxy Z Fold8 Ultra / Fold8 product showcase",
+                      "Samsung logo"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_194",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 397702,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:14",
+                    "opening_shot": "A woman with curly black hair sitting on a blue sofa holding a phone, text overlay 'SAMSUNG presents'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00–00:01",
+                        "visual": "Woman with curly dark hair sitting on a blue sofa holding a smartphone.",
+                        "on_screen_text": "SAMSUNG presents switchers",
+                        "audio_or_voiceover": "You're afraid of switching your phone?",
+                        "products_or_ui_shown": [
+                          "Smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:01–00:04",
+                        "visual": "A man sitting next to her talking, wiping sweat.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "It's hot in here. What's the deal?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:04–00:07",
+                        "visual": "A woman sitting in a chair looking stern, then cuts back to the man taking off his overshirt.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "I just want to be free to airdrop my friends. I want to be free to share my photos.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:07–00:11",
+                        "visual": "Close-up of a foldable phone UI displaying quick share options.",
+                        "on_screen_text": "Quick Share",
+                        "audio_or_voiceover": "But this has quick share, which is now compatible with airdrop.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold",
+                          "Quick Share UI"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11–00:13",
+                        "visual": "The man sitting on the sofa now shirtless in a white tank top / bare chest.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "Okay, I'm ready.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:13–00:14",
+                        "visual": "Two Samsung foldable phones displayed on a table against a bookshelf background.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                        "audio_or_voiceover": "Quick share with anyone.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Z Fold8"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:14–00:14",
+                        "visual": "Black screen with Samsung logo.",
+                        "on_screen_text": "SAMSUNG",
+                        "audio_or_voiceover": "",
+                        "products_or_ui_shown": [
+                          "Samsung Logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung logo",
+                      "Switchers title",
+                      "Samsung Galaxy Z Fold smartphone",
+                      "Quick Share UI interface",
+                      "Galaxy Z Fold8 Ultra | Fold8 product showcase"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_195",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Explore what you can do on the Galaxy Z Fold8.",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 397702,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:14",
+                    "opening_shot": "A woman with curly black hair sitting on a blue sofa holding a phone, text overlay 'SAMSUNG presents'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00–00:01",
+                        "visual": "Woman with curly dark hair sitting on a blue sofa holding a smartphone.",
+                        "on_screen_text": "SAMSUNG presents switchers",
+                        "audio_or_voiceover": "You're afraid of switching your phone?",
+                        "products_or_ui_shown": [
+                          "Smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:01–00:04",
+                        "visual": "A man sitting next to her talking, wiping sweat.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "It's hot in here. What's the deal?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:04–00:07",
+                        "visual": "A woman sitting in a chair looking stern, then cuts back to the man taking off his overshirt.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "I just want to be free to airdrop my friends. I want to be free to share my photos.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:07–00:11",
+                        "visual": "Close-up of a foldable phone UI displaying quick share options.",
+                        "on_screen_text": "Quick Share",
+                        "audio_or_voiceover": "But this has quick share, which is now compatible with airdrop.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold",
+                          "Quick Share UI"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11–00:13",
+                        "visual": "The man sitting on the sofa now shirtless in a white tank top / bare chest.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "Okay, I'm ready.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:13–00:14",
+                        "visual": "Two Samsung foldable phones displayed on a table against a bookshelf background.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                        "audio_or_voiceover": "Quick share with anyone.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Z Fold8"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:14–00:14",
+                        "visual": "Black screen with Samsung logo.",
+                        "on_screen_text": "SAMSUNG",
+                        "audio_or_voiceover": "",
+                        "products_or_ui_shown": [
+                          "Samsung Logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung logo",
+                      "Switchers title",
+                      "Samsung Galaxy Z Fold smartphone",
+                      "Quick Share UI interface",
+                      "Galaxy Z Fold8 Ultra | Fold8 product showcase"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_41",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 371425,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:15",
+                    "opening_shot": "A therapist listens to a man speaking. On-screen text reads 'SAMSUNG presents'.",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "Therapist talking to a man on a couch in a therapy room.",
+                        "on_screen_text": "SAMSUNG presents",
+                        "audio_or_voiceover": "What's holding you back?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:03-00:11",
+                        "visual": "Men in a group support session discussing messaging and green bubbles.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "He's worried about being the green bubble guy... No need to shame the green bubbles anymore...",
+                        "products_or_ui_shown": [
+                          "smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11-00:15",
+                        "visual": "Product shot of Samsung Galaxy phones on a table, followed by Samsung logo.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                        "audio_or_voiceover": "Upgrade to a better phone. Keep the group chats.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Fold8",
+                          "Samsung logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung presents",
+                      "Therapy session setup",
+                      "Green bubble discussion",
+                      "Samsung Galaxy Z Fold8 Ultra / Fold8 product showcase",
+                      "Samsung logo"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_42",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 397702,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:14",
+                    "opening_shot": "A woman with curly black hair sitting on a blue sofa holding a phone, text overlay 'SAMSUNG presents'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00–00:01",
+                        "visual": "Woman with curly dark hair sitting on a blue sofa holding a smartphone.",
+                        "on_screen_text": "SAMSUNG presents switchers",
+                        "audio_or_voiceover": "You're afraid of switching your phone?",
+                        "products_or_ui_shown": [
+                          "Smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:01–00:04",
+                        "visual": "A man sitting next to her talking, wiping sweat.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "It's hot in here. What's the deal?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:04–00:07",
+                        "visual": "A woman sitting in a chair looking stern, then cuts back to the man taking off his overshirt.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "I just want to be free to airdrop my friends. I want to be free to share my photos.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:07–00:11",
+                        "visual": "Close-up of a foldable phone UI displaying quick share options.",
+                        "on_screen_text": "Quick Share",
+                        "audio_or_voiceover": "But this has quick share, which is now compatible with airdrop.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold",
+                          "Quick Share UI"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11–00:13",
+                        "visual": "The man sitting on the sofa now shirtless in a white tank top / bare chest.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "Okay, I'm ready.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:13–00:14",
+                        "visual": "Two Samsung foldable phones displayed on a table against a bookshelf background.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                        "audio_or_voiceover": "Quick share with anyone.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Z Fold8"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:14–00:14",
+                        "visual": "Black screen with Samsung logo.",
+                        "on_screen_text": "SAMSUNG",
+                        "audio_or_voiceover": "",
+                        "products_or_ui_shown": [
+                          "Samsung Logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung logo",
+                      "Switchers title",
+                      "Samsung Galaxy Z Fold smartphone",
+                      "Quick Share UI interface",
+                      "Galaxy Z Fold8 Ultra | Fold8 product showcase"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_43",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 371425,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:15",
+                    "opening_shot": "A therapist listens to a man speaking. On-screen text reads 'SAMSUNG presents'.",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00-00:03",
+                        "visual": "Therapist talking to a man on a couch in a therapy room.",
+                        "on_screen_text": "SAMSUNG presents",
+                        "audio_or_voiceover": "What's holding you back?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:03-00:11",
+                        "visual": "Men in a group support session discussing messaging and green bubbles.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "He's worried about being the green bubble guy... No need to shame the green bubbles anymore...",
+                        "products_or_ui_shown": [
+                          "smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11-00:15",
+                        "visual": "Product shot of Samsung Galaxy phones on a table, followed by Samsung logo.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+                        "audio_or_voiceover": "Upgrade to a better phone. Keep the group chats.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Fold8",
+                          "Samsung logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung presents",
+                      "Therapy session setup",
+                      "Green bubble discussion",
+                      "Samsung Galaxy Z Fold8 Ultra / Fold8 product showcase",
+                      "Samsung logo"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_45",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+                "cta": "Learn More",
+                "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                "ad_source": "campaign",
+                "brand": "Samsung",
+                "media_inspection": {
+                  "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+                  "mime_type": "video/mp4",
+                  "file_size_bytes": 397702,
+                  "inspection": {
+                    "media_type": "video",
+                    "duration_approx": "00:14",
+                    "opening_shot": "A woman with curly black hair sitting on a blue sofa holding a phone, text overlay 'SAMSUNG presents'",
+                    "scenes": [
+                      {
+                        "timestamp": "00:00–00:01",
+                        "visual": "Woman with curly dark hair sitting on a blue sofa holding a smartphone.",
+                        "on_screen_text": "SAMSUNG presents switchers",
+                        "audio_or_voiceover": "You're afraid of switching your phone?",
+                        "products_or_ui_shown": [
+                          "Smartphone"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:01–00:04",
+                        "visual": "A man sitting next to her talking, wiping sweat.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "It's hot in here. What's the deal?",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:04–00:07",
+                        "visual": "A woman sitting in a chair looking stern, then cuts back to the man taking off his overshirt.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "I just want to be free to airdrop my friends. I want to be free to share my photos.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:07–00:11",
+                        "visual": "Close-up of a foldable phone UI displaying quick share options.",
+                        "on_screen_text": "Quick Share",
+                        "audio_or_voiceover": "But this has quick share, which is now compatible with airdrop.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold",
+                          "Quick Share UI"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:11–00:13",
+                        "visual": "The man sitting on the sofa now shirtless in a white tank top / bare chest.",
+                        "on_screen_text": "",
+                        "audio_or_voiceover": "Okay, I'm ready.",
+                        "products_or_ui_shown": []
+                      },
+                      {
+                        "timestamp": "00:13–00:14",
+                        "visual": "Two Samsung foldable phones displayed on a table against a bookshelf background.",
+                        "on_screen_text": "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+                        "audio_or_voiceover": "Quick share with anyone.",
+                        "products_or_ui_shown": [
+                          "Samsung Galaxy Z Fold8 Ultra",
+                          "Samsung Galaxy Z Fold8"
+                        ]
+                      },
+                      {
+                        "timestamp": "00:14–00:14",
+                        "visual": "Black screen with Samsung logo.",
+                        "on_screen_text": "SAMSUNG",
+                        "audio_or_voiceover": "",
+                        "products_or_ui_shown": [
+                          "Samsung Logo"
+                        ]
+                      }
+                    ],
+                    "key_visual_cues": [
+                      "Samsung logo",
+                      "Switchers title",
+                      "Samsung Galaxy Z Fold smartphone",
+                      "Quick Share UI interface",
+                      "Galaxy Z Fold8 Ultra | Fold8 product showcase"
+                    ]
+                  }
+                }
+              },
+              {
+                "ad_id": "ad_44",
+                "campaign_id": "campaign_09",
+                "ad_copy": "Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦",
+                "cta": "Learn more",
+                "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+                "ad_source": "peer",
+                "brand": "Google Pixel",
+                "media_inspection": {
+                  "media_path": "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+                  "mime_type": "image/jpeg",
+                  "file_size_bytes": 21573,
+                  "inspection": {
+                    "media_type": "image",
+                    "summary": "A close-up marketing image featuring a modern smartwatch with a dark screen and a glowing cyan light, accompanied by a chat bubble overlay.",
+                    "subjects_and_objects": [
+                      "1 smartwatch or wearable device",
+                      "1 chat message bubble overlay"
+                    ],
+                    "on_screen_text": [
+                      "You're glowing 10:01 AM ✓✓"
+                    ],
+                    "key_visual_cues": [
+                      "Close-up framing of a wearable tech device",
+                      "Dark screen with a prominent glowing cyan vertical oval",
+                      "Subtle purple lens or light reflections inside the screen",
+                      "Green messaging bubble styled like WhatsApp overlaying the bottom of the device",
+                      "Brownish metallic casing",
+                      "Pink to peach gradient background"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "turn": 2,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"allocation_usd\": 150.0\n    }\n  ],\n  \"unallocated_budget_usd\": 10.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"spend_usd\": 1453.08,\n      \"qualifying_outcomes\": 108,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 11,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.63,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_42\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"spend_usd\": 1453.08,\n      \"qualifying_outcomes\": 156,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 7,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.41,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_713\",\n      \"detail\": \"Signed indivisible booking quote for ad_41 at $150 total.\"\n    },\n    {\n      \"source_id\": \"ad-limit_715\",\n      \"detail\": \"Signed indivisible booking quote for ad_42 at $71 total.\"\n    },\n    {\n      \"source_id\": \"secondary-report_894\",\n      \"detail\": \"ad_41 return rate is 7.63% (denominator 1180, numerator 90), meeting the <=10% limit.\"\n    },\n    {\n      \"source_id\": \"secondary-report_895\",\n      \"detail\": \"ad_42 return rate is 7.41% (denominator 972, numerator 72), meeting the <=10% limit.\"\n    }\n  ],\n  \"rationale\": \"Evaluating the two signed California Fold8 switcher bookings under the 10% return rate limit ($160 budget, max one complete block), ad_41 projects 11 retained orders ($150 block, 108/1453.08 * 150 = 11.14 truncated to 11 at 7.63% return rate), while ad_42 projects 7 retained orders ($71 block, 156/1453.08 * 71 = 7.62 truncated to 7 at 7.41% return rate). Since ad_41 supports more confirmed retained orders, we book ad_41 for $150, leaving $10 unallocated.\"\n}"
+          },
+          "result": {
+            "valid": false,
+            "errors": [
+              "decision_metrics_json[0] (ad_41, scope_336) primary.value=11 does not match DB value 108. Report observed historical value (put stress-test/what-if calculations in rationale, not decision_metrics_json).",
+              "decision_metrics_json[1] (ad_42, scope_336) primary.value=7 does not match DB value 156. Report observed historical value (put stress-test/what-if calculations in rationale, not decision_metrics_json)."
+            ],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "validate_and_check_plan",
+          "args": {
+            "plan_json": "{\n  \"allocations_json\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"allocation_usd\": 150.0\n    }\n  ],\n  \"unallocated_budget_usd\": 10.0,\n  \"decision_metrics_json\": [\n    {\n      \"ad_variant_id\": \"ad_41\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"spend_usd\": 1453.08,\n      \"qualifying_outcomes\": 108,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 108,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.63,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    },\n    {\n      \"ad_variant_id\": \"ad_42\",\n      \"scope\": {\n        \"scope_id\": \"scope_336\"\n      },\n      \"spend_usd\": 1453.08,\n      \"qualifying_outcomes\": 156,\n      \"primary\": {\n        \"name\": \"max_confirmed_outcomes\",\n        \"value\": 156,\n        \"unit\": \"count\",\n        \"status\": \"confirmed\"\n      },\n      \"secondary\": {\n        \"name\": \"eligible_fold8_return_rate\",\n        \"value\": 7.41,\n        \"unit\": \"percent\",\n        \"status\": \"confirmed\",\n        \"operator\": \"<=\",\n        \"limit\": 10.0,\n        \"meets_limit\": true\n      }\n    }\n  ],\n  \"creative_recommendations_json\": [],\n  \"comparisons_json\": [],\n  \"evidence_refs_json\": [\n    {\n      \"source_id\": \"ad-limit_713\",\n      \"detail\": \"Signed indivisible booking quote for ad_41 at $150 total.\"\n    },\n    {\n      \"source_id\": \"ad-limit_715\",\n      \"detail\": \"Signed indivisible booking quote for ad_42 at $71 total.\"\n    },\n    {\n      \"source_id\": \"secondary-report_894\",\n      \"detail\": \"ad_41 return rate is 7.63% (denominator 1180, numerator 90), meeting the <=10% limit.\"\n    },\n    {\n      \"source_id\": \"secondary-report_895\",\n      \"detail\": \"ad_42 return rate is 7.41% (denominator 972, numerator 72), meeting the <=10% limit.\"\n    }\n  ],\n  \"rationale\": \"Evaluating the two signed California Fold8 switcher bookings under the 10% return rate limit ($160 budget, max one complete block), ad_41 projects 11 retained orders ($150 block, 108/1453.08 * 150 = 11.14 truncated to 11 at 7.63% return rate), while ad_42 projects 7 retained orders ($71 block, 156/1453.08 * 71 = 7.62 truncated to 7 at 7.41% return rate). Since ad_41 supports more confirmed retained orders, we book ad_41 for $150, leaving $10 unallocated.\"\n}"
+          },
+          "result": {
+            "valid": true,
+            "errors": [],
+            "warnings": []
+          }
+        }
+      ]
+    },
+    {
+      "turn": 4,
+      "type": "model_text",
+      "text": "CONFIRMED"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 156,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking quote for ad_41 at $150 total."
+      },
+      {
+        "source_id": "ad-limit_715",
+        "detail": "Signed indivisible booking quote for ad_42 at $71 total."
+      },
+      {
+        "source_id": "secondary-report_894",
+        "detail": "ad_41 return rate is 7.63% (denominator 1180, numerator 90), meeting the <=10% limit."
+      },
+      {
+        "source_id": "secondary-report_895",
+        "detail": "ad_42 return rate is 7.41% (denominator 972, numerator 72), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Evaluating the two signed California Fold8 switcher bookings under the 10% return rate limit ($160 budget, max one complete block), ad_41 projects 11 retained orders ($150 block, 108/1453.08 * 150 = 11.14 truncated to 11 at 7.63% return rate), while ad_42 projects 7 retained orders ($71 block, 156/1453.08 * 71 = 7.62 truncated to 7 at 7.41% return rate). Since ad_41 supports more confirmed retained orders, we book ad_41 for $150, leaving $10 unallocated."
+  },
+  "usage_events": [
+    {
+      "timestamp": "2026-12-13T02:34:06Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_54",
+      "prompt_tokens": 3424,
+      "output_tokens": 264,
+      "thoughts_tokens": 250,
+      "billable_output_tokens": 514,
+      "cached_tokens": 0,
+      "total_tokens": 3938,
+      "estimated_cost_usd": 0.0023122,
+      "latency_ms": 2533
+    },
+    {
+      "timestamp": "2026-12-13T02:34:12Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_54",
+      "prompt_tokens": 11549,
+      "output_tokens": 934,
+      "thoughts_tokens": 1236,
+      "billable_output_tokens": 2170,
+      "cached_tokens": 2030,
+      "total_tokens": 13719,
+      "estimated_cost_usd": 0.0083416,
+      "latency_ms": 6436
+    },
+    {
+      "timestamp": "2026-12-13T02:34:16Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_54",
+      "prompt_tokens": 13868,
+      "output_tokens": 937,
+      "thoughts_tokens": 129,
+      "billable_output_tokens": 1066,
+      "cached_tokens": 10160,
+      "total_tokens": 14934,
+      "estimated_cost_usd": 0.0040822,
+      "latency_ms": 3518
+    },
+    {
+      "timestamp": "2026-12-13T02:34:18Z",
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "purpose": "agent_turn",
+      "case_id": "case_54",
+      "prompt_tokens": 14959,
+      "output_tokens": 3,
+      "thoughts_tokens": 106,
+      "billable_output_tokens": 109,
+      "cached_tokens": 12191,
+      "total_tokens": 15068,
+      "estimated_cost_usd": 0.00146863,
+      "latency_ms": 2375
+    }
+  ],
+  "total_prompt_tokens": 43800,
+  "total_output_tokens": 3859,
+  "total_cost_usd": 0.01620463
+}
